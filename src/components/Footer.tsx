@@ -61,11 +61,14 @@ export default function Footer() {
             </li>
             <li className="flex items-start gap-3">
               <MapPin className="h-4 w-4 mt-0.5 text-em-300 shrink-0" />
-              <span>
+              <a
+                href={site.mapsHref}
+                target="_blank"
+                rel="noopener noreferrer"
+                className="hover:text-em-300 transition-colors"
+              >
                 {site.address}
-                <br />
-                {site.address2}
-              </span>
+              </a>
             </li>
             <li className="flex items-start gap-3">
               <Clock className="h-4 w-4 mt-0.5 text-em-300 shrink-0" />

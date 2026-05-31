@@ -3,8 +3,8 @@ export const site = {
   phone: "(646) 543-5763",
   phoneHref: "tel:+16465435763",
   email: "contact@247manhattanplumbingnyc.com",
-  address: "5 W 37th St, New York, NY 10018",
-  address2: "3441 Broadway, New York, NY 10031",
+  address: "3441 Broadway, New York, NY 10031",
+  mapsHref: "https://maps.google.com/?q=3441+Broadway+New+York+NY+10031",
   hours: "Open 24 Hours · 7 Days a Week",
   tagline: "Emergency plumbers open around the clock",
 };
@@ -157,7 +157,7 @@ export const faqs = [
   },
   {
     q: "How fast can you get to me?",
-    a: "We're based in Midtown (5 W 37th St) and Harlem (3441 Broadway), so we can reach most of Manhattan quickly. Emergencies are given top priority for the fastest possible dispatch.",
+    a: "We're based at 3441 Broadway in Harlem, so we can reach most of Manhattan quickly. Emergencies are given top priority for the fastest possible dispatch.",
   },
   {
     q: "What plumbing services do you offer?",

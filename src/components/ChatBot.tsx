@@ -77,7 +77,7 @@ export default function ChatBot() {
       case "areas":
         setStep("areas");
         botSay(
-          "We cover all of Manhattan from our Midtown (5 W 37th St) and Harlem (3441 Broadway) locations — Midtown, Harlem, the Upper East & West Sides, Chelsea, SoHo, TriBeCa, the Financial District and more. Are you in Manhattan?"
+          "We cover all of Manhattan from our base at 3441 Broadway in Harlem — Midtown, Harlem, the Upper East & West Sides, Chelsea, SoHo, TriBeCa, the Financial District and more. Are you in Manhattan?"
         );
         break;
       case "book":

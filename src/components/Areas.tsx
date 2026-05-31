@@ -1,5 +1,5 @@
 import Image from "next/image";
-import { MapPin } from "lucide-react";
+import { MapPin, Navigation } from "lucide-react";
 import { areas, site } from "@/lib/site";
 import Reveal from "./Reveal";
 
@@ -13,8 +13,8 @@ export default function Areas() {
             All across <span className="text-grad">Manhattan.</span>
           </h2>
           <p className="mt-5 text-lg text-slate-ink/65 max-w-lg">
-            With locations in Midtown and Harlem, we reach every corner of
-            Manhattan fast — 24 hours a day.
+            Based at 3441 Broadway in Harlem, we reach every corner of Manhattan
+            fast — 24 hours a day.
           </p>
 
           <div className="mt-8 flex flex-wrap gap-2.5">
@@ -29,19 +29,21 @@ export default function Areas() {
             ))}
           </div>
 
-          <div className="mt-8 grid sm:grid-cols-2 gap-4">
-            <div className="rounded-2xl border border-em-100 bg-em-50/40 p-5">
+          <div className="mt-8 flex flex-col sm:flex-row sm:items-center gap-4 rounded-2xl border border-em-100 bg-em-50/40 p-5">
+            <div className="flex-1">
               <div className="text-xs font-semibold uppercase tracking-wide text-em-600">
-                Midtown
+                Our Location
               </div>
               <div className="mt-1 font-bold text-slate-ink">{site.address}</div>
             </div>
-            <div className="rounded-2xl border border-em-100 bg-em-50/40 p-5">
-              <div className="text-xs font-semibold uppercase tracking-wide text-em-600">
-                Harlem
-              </div>
-              <div className="mt-1 font-bold text-slate-ink">{site.address2}</div>
-            </div>
+            <a
+              href={site.mapsHref}
+              target="_blank"
+              rel="noopener noreferrer"
+              className="inline-flex items-center justify-center gap-2 rounded-full bg-grad px-5 py-3 text-sm font-bold text-white transition-transform hover:-translate-y-0.5"
+            >
+              <Navigation className="h-4 w-4" /> Get Directions
+            </a>
           </div>
         </Reveal>
 

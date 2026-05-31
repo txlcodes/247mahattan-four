@@ -8,7 +8,7 @@ const details = [
   { icon: Phone, label: "Call 24/7", value: site.phone, href: site.phoneHref },
   { icon: Mail, label: "Email", value: site.email, href: `mailto:${site.email}` },
   { icon: Clock, label: "Hours", value: site.hours },
-  { icon: MapPin, label: "Midtown", value: site.address },
+  { icon: MapPin, label: "Location", value: site.address, href: site.mapsHref },
 ];
 
 export default function Contact() {
